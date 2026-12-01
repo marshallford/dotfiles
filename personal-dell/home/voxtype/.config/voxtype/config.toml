@@ -10,10 +10,13 @@ sample_rate = 16000
 max_duration_secs = 120
 
 [parakeet]
-model = "parakeet-tdt-0.6b-v3"
+model = "parakeet-ultra-Q8_0.gguf"
 
 [osd]
 frontend = "quickshell"
+
+[tray]
+enabled = false
 
 [output]
 mode = "type"

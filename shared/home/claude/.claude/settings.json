@@ -1,11 +1,17 @@
 {
   "cleanupPeriodDays": 365,
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "Bash(gh search *)"
+    ]
+  },
   "model": "opus",
   "effortLevel": "high",
-  "agentPushNotifEnabled": true,
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
     }
-  }
+  },
+  "agentPushNotifEnabled": true
 }

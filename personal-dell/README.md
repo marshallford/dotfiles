@@ -300,7 +300,7 @@ DMS_PRIVESC=sudo dms-greeter sync # adds ${USER} to the greeter group
 ## CLI applications
 
 ```shell
-yay -S ethtool wavemon smartmontools nmap bind pacman-contrib rsync ripgrep jq yq d2 jpegoptim yt-dlp zsh-antidote zsh-pure-prompt restic github-cli kubectl kubelogin kustomize helm k9s aws-cli-v2 google-cloud-cli fluxcd age sops bitwarden-cli cosign tfenv rustup nvm go uv bats goreleaser-bin docker docker-buildx docker-compose podman kind istio cilium-cli ollama
+yay -S ethtool wavemon smartmontools android-tools nmap bind pacman-contrib rsync ripgrep jq jwt-cli yq d2 jpegoptim yt-dlp zsh-antidote zsh-pure-prompt restic github-cli kubectl kubelogin kustomize helm k9s aws-cli-v2 google-cloud-cli fluxcd age sops bitwarden-cli cosign tfenv rustup nvm go uv bats goreleaser-bin docker docker-buildx docker-compose podman kind istio cilium-cli ollama
 sudo usermod -aG tfenv ${USER}
 sudo systemctl enable --now docker.socket
 sudo usermod -aG docker ${USER}

@@ -40,5 +40,6 @@
   "chat.disableAIFeatures": true,
   "chat.agent.enabled": false,
   "claudeCode.hideOnboarding": true,
-  "workbench.browser.openLocalhostLinks": false
+  "workbench.browser.openLocalhostLinks": false,
+  "claudeCode.newLook": true
 }

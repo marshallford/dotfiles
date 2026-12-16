@@ -1,6 +1,6 @@
 # Work MacBook Installation Guide
 
-> macOS, Apple Silicon, Homebrew, Ghostty, Colima containers
+> macOS, Apple Silicon, Homebrew, Ghostty, Colima containers, Handy dictation
 
 ## Bootstrap
 
@@ -94,6 +94,16 @@ cd ~/Documents/Projects/dotfiles # root of dotfiles repository
 stow --no-folding -d shared/home -t ~ claude ghostty git git-personal ssh ssh-personal zsh
 stow --no-folding -d work-macbook/home -t ~ ghostty git ssh terraform vpn vscode zsh
 ```
+
+## Voice-to-text (Handy)
+
+Handy comes from the Brewfile. It saves every setting, along with machine state such as the selected microphone, into one `~/Library/Application Support/com.pais.handy/settings_store.json` that it rewrites whole, so the settings are chosen in the app on first launch instead of stowed:
+
+1. Allow Microphone and Accessibility when prompted
+2. Model: Parakeet Unified English 0.6B (Q8_0), the default
+3. Transcribe shortcut: Right ⌘ alone, with the default hold-or-toggle activation (hold to talk, tap to keep recording)
+4. Overlay position: bottom
+5. Launch at login: on
 
 ## Secrets
 
